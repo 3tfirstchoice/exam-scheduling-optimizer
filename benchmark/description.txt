@@ -1,0 +1,12 @@
+==========================================================================
+📄 MÔ HÌNH TOÁN HỌC: TỐI ƯU HÓA LỊCH COI THI (NSGA-II + SCALARIZATION)
+==========================================================================
+Mô hình hướng tới giải quyết bài toán phân công đa mục tiêu (Multi-Objective):
+1. Hàm mục tiêu tổng quát: Min F(x) = (f1(x), f2(x), f3(x))
+   - f1(x): Tổng điểm phạt vi phạm ràng buộc cứng (Trùng lịch, đổi cơ sở).
+   - f2(x): Độ lệch chuẩn tải trọng công việc (Tối ưu công bằng xã hội).
+   - f3(x): Chỉ số bảo vệ sức khỏe (Hạn chế ca muộn cho cán bộ lớn tuổi).
+
+2. Kỹ thuật Scalarization tích hợp: Augmented Tchebycheff Mở rộng
+   Min [ max_i( w_i * (f_i(x) - z_i*) ) + rho * sum( f_i(x) - z_i* ) ]
+==========================================================================

@@ -1,0 +1,10 @@
+# Môi trường ảo của Python 
+.venv/
+venv/
+ENV/
+
+# Các file bộ nhớ đệm do Python tự sinh ra khi chạy code
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
